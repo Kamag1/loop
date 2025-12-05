@@ -1,9 +1,3 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 html, body {
     height: 100%;
     min-height: 100%;
@@ -91,14 +85,14 @@ main {
 }
 
 .man {
-    background: url(../img/men.png) no-repeat;
+    background: url("../img/men.png") no-repeat;
     background-position-x: right;
     background-position-y: bottom;
 }
 
 .women {
     padding-left: 35px;
-    background: url(../img/women.png) no-repeat;
+    background: url("../img/women.png") no-repeat;
     background-position-x: right;
     background-position-y: bottom;
 }
@@ -108,7 +102,11 @@ main {
 }
 
 .header-menu {
+    position: fixed;
+    width: 100%;
     min-height: 90px;
+    top: 0;
+    z-index: 100;
 }
 
 .section_wrapper {
@@ -206,8 +204,72 @@ ul {
     fill: #9b6f50;
 }
 
-.logo2{
-    float: left;
-    margin-left: 20px;
-    margin-right: 20px;
+.slider_item{
+    position: relative;
+    display: flex;
+    padding-top: 166px;
+    justify-content: space-between;
+    min-height: 564px;
+    background: url('../img/кроссовка.png') no-repeat right center;
+}
+
+.slider_text{
+    font-size: 30px;
+}
+
+.slider_big-text{
+    font-family: "montserratbold","Arial",sans-serif;
+    font-weight: bold;
+    font-size: 55px;
+    text-transform: uppercase;
+}
+
+.button{
+    display: block;
+    width: 240px;
+    padding: 22px 0;
+    text-align: center;
+    background-color: #D7B399;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+    color: #fff;
+}
+
+.slider_item-price{
+    font-family: "montserratbold","Arial",sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.slider_price--old{
+    font-size: 24px;
+    text-decoration-line: line-through;
+}
+
+.slider_price--new{
+    font-size: 42px;
+    color: #D84033;
+}
+
+.slider_button{
+    position: absolute;
+    top: 50%;
+}
+
+.slider_button--prev{
+    left: +250px;
+    border: none;
+    background-color: #F9F6F1;
+}
+
+.slider_button--next{
+    right: +250px;
+    border: none;
+    background-color: #F9F6F1;
+}
+
+.banner{
+    background-color: #F9F6F1;
+    padding: 90px 0;
 }
